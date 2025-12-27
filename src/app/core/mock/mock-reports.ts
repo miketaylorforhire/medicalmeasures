@@ -1,0 +1,60 @@
+import { HedisReport } from '../models/report.model';
+import { MOCK_MEASURES } from './mock-measures';
+
+export const MOCK_REPORTS: HedisReport[] = [
+  {
+    id: 'R001',
+    reportName: 'HEDIS 2026 Interim Report',
+    measurementYear: 2026,
+    reportType: 'interim',
+    productLine: 'commercial',
+    status: 'in_review',
+    measures: MOCK_MEASURES.slice(0, 8).map(m => ({
+      measureId: m.measureId,
+      measureName: m.name,
+      rate: m.rate,
+      numerator: m.numerator,
+      denominator: m.denominator,
+      dataSource: m.dataSource,
+    })),
+    createdBy: 'Sarah Chen',
+    createdAt: new Date('2026-01-15'),
+  },
+  {
+    id: 'R002',
+    reportName: 'HEDIS 2026 Final Report',
+    measurementYear: 2026,
+    reportType: 'final',
+    productLine: 'commercial',
+    status: 'draft',
+    measures: MOCK_MEASURES.map(m => ({
+      measureId: m.measureId,
+      measureName: m.name,
+      rate: m.rate,
+      numerator: m.numerator,
+      denominator: m.denominator,
+      dataSource: m.dataSource,
+    })),
+    createdBy: 'Linda Park',
+    createdAt: new Date('2026-02-10'),
+  },
+  {
+    id: 'R003',
+    reportName: 'HEDIS 2025 Final – Submitted',
+    measurementYear: 2025,
+    reportType: 'final',
+    productLine: 'medicaid',
+    status: 'submitted',
+    measures: MOCK_MEASURES.slice(0, 10).map(m => ({
+      measureId: m.measureId,
+      measureName: m.name,
+      rate: m.rate - 2.5,
+      numerator: m.numerator - 50,
+      denominator: m.denominator,
+      dataSource: m.dataSource,
+    })),
+    createdBy: 'Priya Patel',
+    createdAt: new Date('2025-10-15'),
+    submittedAt: new Date('2025-11-01'),
+  },
+];

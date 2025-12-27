@@ -1,0 +1,22 @@
+memberId,memberName,memberDob,plan,measureId,measureName,gapType,dueDate,status,priority,assignedTo,providerId,providerName,notes
+M001,James Hartley,1958-03-14,BlueCross PPO,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-05-15,open,high,Dr. Angela Torres,P101,Dr. Angela Torres,Patient due for annual HbA1c. Last result 9.2% (2025-04-01).
+M001,James Hartley,1958-03-14,BlueCross PPO,CBP,Controlling High Blood Pressure,BP reading needed,2026-06-30,in_progress,medium,Dr. Angela Torres,P101,Dr. Angela Torres,Telehealth visit scheduled 2026-05-10.
+M002,Sandra Kwan,1962-07-22,Aetna HMO,BCS,Breast Cancer Screening,Mammogram overdue,2026-04-30,open,high,,P102,Dr. Marcus Reid,No mammogram on file since 2023.
+M003,Robert Espinoza,1945-11-05,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-07-31,open,high,,P101,Dr. Angela Torres,Patient declined colonoscopy; offer FIT kit.
+M003,Robert Espinoza,1945-11-05,Medicare Advantage,CBP,Controlling High Blood Pressure,BP reading needed,2026-05-01,open,high,Dr. Angela Torres,P101,Dr. Angela Torres,BP 148/92 at last visit (2025-11-12). Target <140/90.
+M004,Patricia Nguyen,1970-04-30,United PPO,CCS,Cervical Cancer Screening,Pap smear overdue,2026-08-31,open,medium,,P103,Dr. Sarah Okonkwo,
+M005,Charles Bergman,1953-09-18,BlueCross HMO,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-04-15,open,high,,P102,Dr. Marcus Reid,HbA1c overdue. Last value 8.7% (2025-01-20).
+M005,Charles Bergman,1953-09-18,BlueCross HMO,EED,Eye Exam for Diabetics,Retinal exam needed,2026-06-15,in_progress,medium,Dr. Marcus Reid,P102,Dr. Marcus Reid,Referral sent to ophthalmology 2026-03-05.
+M007,William Rollins,1940-12-27,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-05-31,open,high,,P101,Dr. Angela Torres,Age 85 — discuss appropriateness of screening with patient.
+M007,William Rollins,1940-12-27,Medicare Advantage,CBP,Controlling High Blood Pressure,BP reading needed,2026-04-01,open,high,,P101,Dr. Angela Torres,BP uncontrolled. Multiple readings >150/95.
+M009,Michael O'Brien,1957-08-16,United HMO,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-05-30,open,medium,,P102,Dr. Marcus Reid,
+M011,David Nakamura,1949-05-24,Medicare Advantage,BCS,Breast Cancer Screening,Mammogram overdue,2026-07-31,open,low,,P103,Dr. Sarah Okonkwo,Note: BCS measure applies to female members only — exclude.
+M013,Richard Coleman,1955-03-31,BlueCross PPO,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-06-01,in_progress,high,Dr. Kevin Zhao,P104,Dr. Kevin Zhao,FIT kit mailed 2026-03-15. Awaiting return.
+M015,Joseph Delgado,1961-11-20,United PPO,CBP,Controlling High Blood Pressure,BP reading needed,2026-04-30,open,medium,,P103,Dr. Sarah Okonkwo,
+M016,Nancy Johansson,1966-09-02,Medicare Advantage,BCS,Breast Cancer Screening,Mammogram overdue,2026-05-01,open,high,,P101,Dr. Angela Torres,Last mammogram 2023-10-14. Overdue.
+M016,Nancy Johansson,1966-09-02,Medicare Advantage,CCS,Cervical Cancer Screening,Pap smear overdue,2026-08-01,open,medium,,P101,Dr. Angela Torres,
+M018,Betty Gutierrez,1943-12-08,Medicare Advantage,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-03-31,open,high,,P102,Dr. Marcus Reid,HbA1c critically overdue. Last test 2024-09-01 at 10.4%.
+M018,Betty Gutierrez,1943-12-08,Medicare Advantage,EED,Eye Exam for Diabetics,Retinal exam needed,2026-04-30,open,high,,P102,Dr. Marcus Reid,No retinal exam on record.
+M021,George Whitfield,1951-08-04,United PPO,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-05-20,open,high,,P104,Dr. Kevin Zhao,A1c last drawn 2024-08-11 at 9.8%. Patient reports poor medication adherence.
+M019,Christopher Park,1969-06-25,Cigna PPO,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-09-30,open,low,,P103,Dr. Sarah Okonkwo,
+M020,Margaret Ellis,1983-02-19,Aetna HMO,CCS,Cervical Cancer Screening,Pap smear overdue,2026-10-31,open,low,,P101,Dr. Angela Torres,

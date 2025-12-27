@@ -1,0 +1,21 @@
+memberId,memberName,memberDob,plan,measureId,measureName,gapType,dueDate,status,priority,assignedTo,providerId,providerName,notes
+M101,Alice Carmichael,1956-04-12,BlueCross PPO,BCS,Breast Cancer Screening,Mammogram overdue,2026-05-31,open,high,,P201,Dr. Layla Hassan,No mammogram on file. Last recorded 2022-11-03.
+M101,Alice Carmichael,1956-04-12,BlueCross PPO,CBP,Controlling High Blood Pressure,BP reading needed,2026-06-15,in_progress,medium,Dr. Layla Hassan,P201,Dr. Layla Hassan,Follow-up appointment set for 2026-05-20.
+M102,Frank Trevino,1948-09-30,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-04-30,open,high,,P202,Dr. James Osei,FIT kit sent 2026-02-10 — no return. Resend or schedule colonoscopy.
+M102,Frank Trevino,1948-09-30,Medicare Advantage,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-05-15,open,high,,P202,Dr. James Osei,Last HbA1c 10.1% (2025-03-22). Poorly controlled. Medication review needed.
+M104,Harold Yuen,1960-11-23,Aetna PPO,CBP,Controlling High Blood Pressure,BP reading needed,2026-05-01,open,medium,,P201,Dr. Layla Hassan,BP readings inconsistent. Advise home monitoring.
+M106,Jerome Blackwell,1943-07-19,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-04-15,open,high,,P202,Dr. James Osei,Age 82 — patient and family prefer watchful waiting. Document shared decision.
+M106,Jerome Blackwell,1943-07-19,Medicare Advantage,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-03-31,open,high,,P202,Dr. James Osei,A1c 11.2% at last draw (2024-12-01). Urgent follow-up required.
+M106,Jerome Blackwell,1943-07-19,Medicare Advantage,EED,Eye Exam for Diabetics,Retinal exam needed,2026-05-31,open,high,,P202,Dr. James Osei,No retinal exam in 3 years. Refer to ophthalmology.
+M108,Leonard Cortez,1952-10-06,Cigna PPO,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-07-01,in_progress,medium,Dr. Omar Figueroa,P204,Dr. Omar Figueroa,Colonoscopy scheduled 2026-06-12.
+M110,Nelson Griffith,1958-12-29,United PPO,CBP,Controlling High Blood Pressure,BP reading needed,2026-06-30,open,medium,,P202,Dr. James Osei,
+M112,Paul Ishikawa,1946-02-18,Medicare Advantage,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-04-30,open,high,,P204,Dr. Omar Figueroa,HbA1c 9.5% (2025-06-14). Medication adjustment discussed at last visit.
+M112,Paul Ishikawa,1946-02-18,Medicare Advantage,CBP,Controlling High Blood Pressure,BP reading needed,2026-04-30,in_progress,high,Dr. Omar Figueroa,P204,Dr. Omar Figueroa,BP 155/98. On lisinopril — consider dose increase.
+M113,Rhonda Mcallister,1973-09-11,Cigna HMO,CCS,Cervical Cancer Screening,Pap smear overdue,2026-09-30,open,low,,P201,Dr. Layla Hassan,
+M115,Teresa Yamamoto,1969-11-15,United HMO,BCS,Breast Cancer Screening,Mammogram overdue,2026-06-30,open,medium,,P203,Dr. Nina Petrov,Patient prefers 3D mammogram — referral to imaging center sent.
+M116,Ulysses Grant Jr.,1954-07-09,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-05-15,open,high,,P204,Dr. Omar Figueroa,Declined prior year. Re-engage at next visit.
+M118,Walter Okafor,1950-06-01,Cigna PPO,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-05-01,open,high,,P202,Dr. James Osei,A1c 8.9% (2025-04-30). Dietary counseling referral placed.
+M118,Walter Okafor,1950-06-01,Cigna PPO,EED,Eye Exam for Diabetics,Retinal exam needed,2026-06-01,open,medium,,P202,Dr. James Osei,Last retinal exam 2023-07-19. Due for annual follow-up.
+M120,Zachary Drummond,1944-08-26,Medicare Advantage,COL,Colorectal Cancer Screening,Colonoscopy or FOBT needed,2026-04-01,open,high,,P204,Dr. Omar Figueroa,Overdue. Patient has history of polyps — colonoscopy preferred over FIT.
+M120,Zachary Drummond,1944-08-26,Medicare Advantage,CDC,Diabetes HbA1c Control,HbA1c test overdue,2026-03-15,open,high,,P204,Dr. Omar Figueroa,A1c 10.8% (2024-11-05). Endocrinology referral under consideration.
+M120,Zachary Drummond,1944-08-26,Medicare Advantage,CBP,Controlling High Blood Pressure,BP reading needed,2026-04-15,open,high,,P204,Dr. Omar Figueroa,BP 162/101 at last visit. On two antihypertensives — review compliance.

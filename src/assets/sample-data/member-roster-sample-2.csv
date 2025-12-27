@@ -1,0 +1,21 @@
+memberId,firstName,lastName,dateOfBirth,gender,plan,eligibilityStart,eligibilityEnd,providerId,providerName,riskScore
+M101,Alice,Carmichael,1956-04-12,F,BlueCross PPO,2025-01-01,,P201,Dr. Layla Hassan,1.64
+M102,Frank,Trevino,1948-09-30,M,Medicare Advantage,2025-01-01,,P202,Dr. James Osei,2.89
+M103,Gloria,Hutchinson,1971-06-17,F,Cigna HMO,2025-01-01,,P203,Dr. Nina Petrov,0.71
+M104,Harold,Yuen,1960-11-23,M,Aetna PPO,2025-01-01,,P201,Dr. Layla Hassan,1.38
+M105,Irene,Stanton,1965-03-08,F,United HMO,2025-02-01,,P204,Dr. Omar Figueroa,0.55
+M106,Jerome,Blackwell,1943-07-19,M,Medicare Advantage,2025-01-01,,P202,Dr. James Osei,3.47
+M107,Katherine,Voss,1979-01-25,F,BlueCross HMO,2025-01-01,,P203,Dr. Nina Petrov,0.48
+M108,Leonard,Cortez,1952-10-06,M,Cigna PPO,2025-01-01,,P204,Dr. Omar Figueroa,1.92
+M109,Mildred,Kapoor,1967-05-14,F,Aetna HMO,2025-03-01,,P201,Dr. Layla Hassan,0.84
+M110,Nelson,Griffith,1958-12-29,M,United PPO,2025-01-01,,P202,Dr. James Osei,1.57
+M111,Olivia,Sandoval,1985-08-03,F,BlueCross PPO,2025-01-01,,P203,Dr. Nina Petrov,0.33
+M112,Paul,Ishikawa,1946-02-18,M,Medicare Advantage,2025-01-01,,P204,Dr. Omar Figueroa,2.74
+M113,Rhonda,Mcallister,1973-09-11,F,Cigna HMO,2025-01-01,,P201,Dr. Layla Hassan,0.62
+M114,Stanley,Brennan,1961-04-27,M,Aetna PPO,2025-01-01,,P202,Dr. James Osei,1.19
+M115,Teresa,Yamamoto,1969-11-15,F,United HMO,2025-02-01,,P203,Dr. Nina Petrov,0.90
+M116,Ulysses,Grant Jr.,1954-07-09,M,Medicare Advantage,2025-01-01,,P204,Dr. Omar Figueroa,2.22
+M117,Vera,Lindqvist,1977-03-22,F,BlueCross HMO,2025-01-01,,P201,Dr. Layla Hassan,0.57
+M118,Walter,Okafor,1950-06-01,M,Cigna PPO,2025-01-01,,P202,Dr. James Osei,2.05
+M119,Yvonne,Castellano,1982-12-10,F,Aetna HMO,2025-01-01,,P203,Dr. Nina Petrov,0.41
+M120,Zachary,Drummond,1944-08-26,M,Medicare Advantage,2025-01-01,,P204,Dr. Omar Figueroa,3.18
